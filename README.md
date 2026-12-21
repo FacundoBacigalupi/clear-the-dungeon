@@ -35,3 +35,7 @@ Full rules, controls and variations: [Docs/RULES.md](Docs/RULES.md).
 - [Architecture](Docs/ARCHITECTURE.md)
 - [Rules](Docs/RULES.md)
 - [TODO](TODO.md)
+
+## License
+
+[MIT](LICENSE) © 2026 Facundo Bacigalupi. Third-party assets, models and libraries keep their own licenses.
